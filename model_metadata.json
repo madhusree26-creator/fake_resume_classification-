@@ -1,0 +1,52 @@
+{
+  "best_model": "Random Forest",
+  "training_date": "2026-03-18T09:13:52",
+  "n_training_samples": 12320,
+  "smote_applied": true,
+  "tfidf_params": {
+    "max_features": "10000",
+    "ngram_range": "(1, 2)",
+    "stop_words": "english",
+    "sublinear_tf": "True",
+    "min_df": "2"
+  },
+  "num_feature_cols": [
+    "skill_count",
+    "word_count",
+    "experience_years",
+    "graduation_year",
+    "skill_experience_ratio",
+    "timeline_issue",
+    "too_many_skills"
+  ],
+  "cv_folds": 5,
+  "cv_results": {
+    "Logistic Regression": {
+      "cv_accuracy_mean": 0.9887,
+      "cv_precision_mean": 0.9812,
+      "cv_recall_mean": 0.9966,
+      "cv_f1_mean": 0.9888,
+      "cv_f1_std": 0.0021
+    },
+    "Random Forest": {
+      "cv_accuracy_mean": 0.9937,
+      "cv_precision_mean": 0.9927,
+      "cv_recall_mean": 0.9946,
+      "cv_f1_mean": 0.9937,
+      "cv_f1_std": 0.0012
+    },
+    "XGBoost": {
+      "cv_accuracy_mean": NaN,
+      "cv_precision_mean": NaN,
+      "cv_recall_mean": NaN,
+      "cv_f1_mean": NaN,
+      "cv_f1_std": NaN
+    }
+  },
+  "holdout_metrics": {
+    "accuracy": 0.9945,
+    "precision": 0.9891,
+    "recall": 0.997,
+    "f1": 0.993
+  }
+}

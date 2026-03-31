@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+.npm
+.eslintcache
+*.log
+
+# Data & Models (Large files)
+*.csv
+*.pkl
+*.h5
+*.joblib
+*.json
+
+# Allow core config JSONs if any (using negation if needed)
+!package.json
+!tsconfig.json
+!model_metadata.json
+!sample_resumes.json
+!Entity Recognition in Resumes.json
+
+# Plots & Figures
+*.png
+*.jpg
+*.jpeg
+
+# Environments
+.env*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific logs
+build_err.txt
+build_log.txt
+
+
+*.pdf
